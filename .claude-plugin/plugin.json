@@ -2,6 +2,7 @@
   "name": "whoislewys-skills",
   "skills": [
     "./engineering/c4-architecture",
+    "./engineering/commit",
     "./engineering/explain-diff-html",
     "./engineering/fix-dep-audit",
     "./engineering/improve-readability",
