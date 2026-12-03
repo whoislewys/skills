@@ -6,8 +6,10 @@
     "./engineering/explain-diff-html",
     "./engineering/fix-dep-audit",
     "./engineering/improve-readability",
+    "./engineering/ponytail",
     "./engineering/prove-it",
     "./engineering/unit-test",
+    "./engineering/write-good-comments",
     "./productivity/cognitive-task-analysis",
     "./productivity/simpler-english",
     "./productivity/simple-english"
